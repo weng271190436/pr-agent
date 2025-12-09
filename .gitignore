@@ -4,6 +4,8 @@
 .env
 .venv/
 venv/
+.venv-py312/
+venv312/
 pr_agent/settings/.secrets.toml
 __pycache__
 dist/
